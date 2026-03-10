@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pookie Verification Center</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-cute">
+  <div id="floating-hearts-container"></div>
+  <div id="sparkle-layer"></div>
+
+  <main id="app">
+    <!-- START SCREEN -->
+    <section id="intro-screen" class="screen active-screen">
+      <div class="intro-card card">
+        <div class="duck-wrapper">
+          <div class="duck-character" aria-hidden="true">
+            <div class="duck-head">
+              <div class="duck-eye duck-eye-left"></div>
+              <div class="duck-eye duck-eye-right"></div>
+              <div class="duck-beak"></div>
+              <div class="duck-blush duck-blush-left"></div>
+              <div class="duck-blush duck-blush-right"></div>
+            </div>
+            <div class="duck-body">
+              <div class="duck-wing duck-wing-left"></div>
+              <div class="duck-wing duck-wing-right"></div>
+            </div>
+          </div>
+          <div class="speech-bubble">
+            <div id="duck-text" class="duck-text"></div>
+            <div class="speech-tail"></div>
+          </div>
+        </div>
+        <form id="name-form" class="name-form">
+          <label for="user-name">What should I call you, pookie?</label>
+          <input id="user-name" name="user-name" type="text" autocomplete="off" placeholder="Type your name…" required />
+          <button type="submit" class="btn primary-btn">Continue</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- TASK SCREEN -->
+    <section id="task-screen" class="screen">
+      <div class="top-bar">
+        <div class="status-pill" id="status-pill">Pookie verification: 0%</div>
+        <button id="theme-toggle" class="btn ghost-btn">Toggle Theme</button>
+      </div>
+
+      <div class="task-layout">
+        <div class="task-panel card">
+          <h2 id="task-title">Task 1</h2>
+          <p id="task-description" class="task-description"></p>
+          <div id="task-content" class="task-content"></div>
+          <button id="task-continue-btn" class="btn primary-btn task-continue-btn" disabled>
+            Next step
+          </button>
+        </div>
+
+        <div class="side-panel">
+          <div class="card fake-scan-card">
+            <h3>System Scan</h3>
+            <div id="scan-output" class="scan-output"></div>
+          </div>
+          <div class="card fake-console-card">
+            <h3>Hacker Console</h3>
+            <div id="console-output" class="console-output"></div>
+          </div>
+          <div class="card pookie-meter-card">
+            <h3>Pookie Level Scanner</h3>
+            <div class="pookie-meter">
+              <div id="pookie-meter-fill" class="pookie-meter-fill"></div>
+            </div>
+            <div id="pookie-meter-label" class="pookie-meter-label">Calculating…</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SCREEN -->
+    <section id="final-screen" class="screen">
+      <div class="final-overlay">
+        <div class="final-message-card card">
+          <h2>Verification Complete</h2>
+          <p id="final-message-text">Preparing your ultimate pookie certificate…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="confetti-layer"></div>
+
+  <!-- PRANK VIDEO OVERLAY -->
+  <div id="video-overlay" class="video-overlay hidden">
+    <video id="prank-video" class="prank-video" src="assets/videos/middle-finger.mp4" playsinline></video>
+  </div>
+
+  <!-- AUDIO -->
+  <audio id="rickroll-audio" src="assets/sounds/rickroll.mp3" preload="auto"></audio>
+  <audio id="background-audio" src="assets/sounds/background-loop.mp3" preload="auto" loop></audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
